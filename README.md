@@ -9,8 +9,8 @@ Please install [mbed CLI](https://github.com/ARMmbed/mbed-cli#installing-mbed-cl
 From the command-line, import the example:
 
 ```
-mbed import mbed-os-example-baremetal-blinky
-cd mbed-os-example-baremetal-blinky
+mbed import mbed-os-example-blinky-baremetal
+cd mbed-os-example-blinky-baremetal
 ```
 
 ### Now compile
@@ -25,7 +25,7 @@ Your PC may take a few minutes to compile your code. At the end, you see the fol
 
 ```
 [snip]
-Image: ./BUILD/K64F/GCC_ARM/mbed-os-example-baremetal-blinky.bin
+Image: ./BUILD/K64F/GCC_ARM/mbed-os-example-blinky-baremetal.bin
 ```
 
 ### Program your board
