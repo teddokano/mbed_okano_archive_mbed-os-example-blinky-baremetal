@@ -2,18 +2,21 @@
  * Copyright (c) 2019 ARM Limited
  * SPDX-License-Identifier: Apache-2.0
  */
+ 
+ /* mbed-fest hands-on session sample 1
+  * bare-metal blinky with classic style code
+  */
 
 #include "mbed.h"
 
-#define WAIT_TIME 500 //msec
-
-DigitalOut led1(LED1);
+DigitalOut myled( LED1 );
 
 int main()
 {
-    while (true)
-    {
-        led1 = !led1;
-        thread_sleep_for(WAIT_TIME);
+    while ( true ) {
+        myled = 1;
+        wait( 0.5 );
+        myled = 0;
+        wait( 0.5 );
     }
 }
